@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/rimworld/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/rimworldvoice-site/#post-what-we-know-ru",
+   "title": "Что известно о RimWorld",
+   "language": "ru",
+   "content_html": "<p>Рассказчик, квесты и колонисты говорят только текстом, больше чем на тридцати официальных языках. Записанной речи в игре нет совсем. Один мод сообщества, RimTalk, генерирует реплики колонистов и читает их локальным синтетическим голосом в реальном времени. У событий и квестов оригинальной игры нет записанной озвучки ни на одном языке. Подводный камень в том, как собраны тексты. Многие из них игра собирает прямо во время партии из правил и переменных, поэтому заранее записанная реплика подходит только для статической части, например вступлений рассказчика и фиксированных текстов о мире. Остальное потребует локального движка синтеза внутри мода. Игра одиночная, моды поддерживаются официально, аудитория большая и постоянная. Поэтому RimWorld стоит во второй волне.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:rimworld",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/rimworld/page-opened/ru",
    "url": "https://famousmonsterr.github.io/rimworldvoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:rimworld",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/rimworld/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/rimworldvoice-site/#post-what-we-know-en",
+   "title": "What we know about RimWorld",
+   "language": "en",
+   "content_html": "<p>The narrator, the quests and the colonists speak only in text, in more than thirty official languages. The game has no recorded speech at all. One community mod, RimTalk, generates colonist lines and reads them with a local synthetic voice in real time. The events and quests of the original game have no recorded voice-over in any language. The catch is in how the texts are built. Many of them are put together at play time from rules and variables, so a line recorded in advance fits only the static part, such as the narrator&#x27;s intros and the fixed lore texts. The rest would need a local synthesis engine inside the mod. The game is single-player, mods are officially supported, and the audience is large and steady. That puts RimWorld in the second wave.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:rimworld",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"
