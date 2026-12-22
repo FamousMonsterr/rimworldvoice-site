@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Голоса»: панорама колонии под окольцованной планетой и четыре щитка (рассказчик, узлы переменных на ПК, реплика колониста, сетка 30+ языков). -->
+  <g stroke="#1b2421" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- небо и орбитальная дуга -->
+    <rect width="800" height="500" fill="#dbe5e8" stroke="none"/>
+    <rect x="0" y="170" width="800" height="190" fill="#f0e4d2" stroke="none"/>
+    <path d="M-40 240 Q400 -20 840 210" fill="none" stroke="#355469" stroke-width="2" stroke-dasharray="6 9" opacity="0.4"/>
+
+    <!-- дальний газовый гигант -->
+    <circle cx="400" cy="240" r="102" fill="#e2c69e" stroke="#9e805a" stroke-width="2" opacity="0.85"/>
+    <ellipse cx="400" cy="240" rx="220" ry="34" transform="rotate(-11 400 240)" fill="none" stroke="#c8ac82" stroke-width="7" opacity="0.62"/>
+
+    <!-- дальние столовые горы и ребро обломка -->
+    <polygon points="0,336 124,284 268,288 380,318 522,306 660,276 800,300 800,378 0,378" fill="#cc8265" stroke="#8a4c39" stroke-width="2"/>
+    <polygon points="622,292 652,226 690,238 666,298" fill="#4f6069" stroke="#1b2421" stroke-width="2.5"/>
+
+    <!-- склон красной травы -->
+    <path d="M0 356 Q260 326 520 354 T800 342 V500 H0 Z" fill="#b84a35" stroke="#7d3426" stroke-width="2.5"/>
+    <path d="M0 416 Q260 390 520 418 T800 408 V500 H0 Z" fill="#9c3c2a" stroke="none"/>
+
+    <!-- два купола колонии с переходом и солнечная батарея -->
+    <rect x="266" y="346" width="128" height="36" fill="#dfd7c8"/>
+    <path d="M126 392 a92 70 0 0 1 184 0 Z" fill="#fcf9f3"/>
+    <rect x="180" y="352" width="54" height="16" rx="5" fill="#7fa5ba" stroke-width="2"/>
+    <path d="M368 392 a78 58 0 0 1 156 0 Z" fill="#f3eee4"/>
+    <rect x="424" y="356" width="44" height="36" rx="10" fill="#355469"/>
+    <polygon points="552,374 636,358 652,398 568,414" fill="#355469"/>
+    <path d="M582 368 l14 38 M610 362 l14 38 M560 392 l84 -16" stroke="#a8c9de" stroke-width="1.5"/>
+
+    <!-- щиток 1: статичные вступления рассказчика (звуковые волны) -->
+    <g>
+      <path d="M58 66 h146 a12 12 0 0 1 12 12 v72 a12 12 0 0 1 -12 12 h-78 l-22 24 4 -24 h-50 a12 12 0 0 1 -12 -12 v-72 a12 12 0 0 1 12 -12 z" fill="#e2f2e7" stroke="#1f6b3b" stroke-width="3.2"/>
+      <path d="M84 114 v12 M104 98 v44 M124 106 v28 M144 90 v60 M164 104 v32 M184 112 v16" stroke="#1f6b3b" stroke-width="5.5"/>
+    </g>
+
+    <!-- щиток 2: живая строка из переменных для движка на ПК -->
+    <g>
+      <path d="M244 38 h150 a12 12 0 0 1 12 12 v72 a12 12 0 0 1 -12 12 h-46 l10 24 -28 -24 h-86 a12 12 0 0 1 -12 -12 v-72 a12 12 0 0 1 12 -12 z" fill="#fbf0dc" stroke="#c78938" stroke-width="3.2"/>
+      <line x1="274" y1="86" x2="364" y2="86" stroke="#8a6024" stroke-width="2.5"/>
+      <circle cx="274" cy="86" r="10" fill="#c78938"/>
+      <rect x="309" y="76" width="20" height="20" rx="4" fill="#355469"/>
+      <polygon points="364,74 376,86 364,98 352,86" fill="#1f6b3b"/>
+    </g>
+
+    <!-- щиток 3: быстрая реплика колониста -->
+    <g>
+      <path d="M430 68 h138 a12 12 0 0 1 12 12 v72 a12 12 0 0 1 -12 12 h-74 l-22 24 4 -24 h-46 a12 12 0 0 1 -12 -12 v-72 a12 12 0 0 1 12 -12 z" fill="#fae8e3" stroke="#b84a35" stroke-width="3.2"/>
+      <path d="M454 102 h92 M454 122 h68 M454 140 h80" stroke="#963725" stroke-width="5"/>
+    </g>
+
+    <!-- щиток 4: сетка 30+ официальных языков -->
+    <g>
+      <path d="M614 114 h128 a12 12 0 0 1 12 12 v72 a12 12 0 0 1 -12 12 h-50 l12 24 -30 -24 h-60 a12 12 0 0 1 -12 -12 v-72 a12 12 0 0 1 12 -12 z" fill="#e4edf3" stroke="#355469" stroke-width="3.2"/>
+      <g fill="#355469" stroke="none">
+        <rect x="634" y="136" width="16" height="10" rx="2"/>
+        <rect x="658" y="136" width="16" height="10" rx="2"/>
+        <rect x="682" y="136" width="16" height="10" rx="2"/>
+        <rect x="706" y="136" width="16" height="10" rx="2"/>
+        <rect x="634" y="156" width="16" height="10" rx="2" fill="#1f6b3b"/>
+        <rect x="658" y="156" width="16" height="10" rx="2"/>
+        <rect x="682" y="156" width="16" height="10" rx="2"/>
+        <rect x="706" y="156" width="16" height="10" rx="2"/>
+        <rect x="634" y="176" width="16" height="10" rx="2"/>
+        <rect x="658" y="176" width="16" height="10" rx="2"/>
+        <rect x="682" y="176" width="16" height="10" rx="2"/>
+        <rect x="706" y="176" width="16" height="10" rx="2"/>
+      </g>
+    </g>
+
+    <!-- трава переднего плана -->
+    <g fill="none" stroke="#6f271a" stroke-width="4">
+      <path d="M44 470 l-8 -30 M52 470 l4 -36 M60 470 l14 -24"/>
+      <path d="M312 476 l-8 -22 M320 476 l6 -28"/>
+      <path d="M726 472 l-10 -32 M734 472 l4 -38 M742 472 l12 -24"/>
+    </g>
+  </g>
+</svg>

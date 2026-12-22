@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Поддержка»: посадочная площадка среди красной травы, капсула снабжения, солнечная панель, шлюз купола и пакет с эмблемой планеты. -->
+  <g stroke="#1b2421" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- небо фронтира -->
+    <rect width="800" height="500" fill="#dbe6e8" stroke="none"/>
+    <rect x="0" y="160" width="800" height="190" fill="#efe4d2" stroke="none"/>
+
+    <!-- газовый гигант вдали -->
+    <ellipse cx="626" cy="112" rx="142" ry="24" transform="rotate(-14 626 112)" fill="none" stroke="#b99c74" stroke-width="8" opacity="0.65"/>
+    <circle cx="626" cy="112" r="56" fill="#e0c29a" stroke="#997c56" stroke-width="2"/>
+    <path d="M488 146 A142 24 -14 0 0 764 78" fill="none" stroke="#f2e6d0" stroke-width="5.5"/>
+
+    <!-- дальние холмы -->
+    <polygon points="0,276 116,222 252,226 350,264 468,248 594,214 714,218 800,250 800,320 0,320" fill="#cf896d" stroke="#8a4c39" stroke-width="2"/>
+
+    <!-- почва и красная трава -->
+    <path d="M0 302 Q200 278 430 296 T800 288 V500 H0 Z" fill="#c25640" stroke="#7d3426" stroke-width="2.5"/>
+    <path d="M0 368 Q220 344 460 366 T800 356 V500 H0 Z" fill="#a8422f" stroke="none"/>
+
+    <!-- посадочная площадка из плит -->
+    <polygon points="200,398 590,398 632,442 158,442" fill="#d9d1c2"/>
+    <line x1="252" y1="398" x2="226" y2="442" stroke="#8e8575" stroke-width="2"/>
+    <line x1="395" y1="398" x2="395" y2="442" stroke="#8e8575" stroke-width="2"/>
+    <line x1="538" y1="398" x2="564" y2="442" stroke="#8e8575" stroke-width="2"/>
+    <!-- сигнальные огни площадки -->
+    <circle cx="192" cy="428" r="6" fill="#72df97" stroke-width="2"/>
+    <circle cx="598" cy="428" r="6" fill="#72df97" stroke-width="2"/>
+
+    <!-- боковой купол колонии слева -->
+    <path d="M22 332 a110 92 0 0 1 220 0 Z" fill="#f3eee4"/>
+    <path d="M132 240 v92" fill="none" stroke="#998f7e" stroke-width="2"/>
+    <rect x="112" y="280" width="52" height="52" rx="14" fill="#d7d0c2"/>
+    <rect x="122" y="290" width="32" height="42" rx="10" fill="#355469"/>
+    <rect x="66" y="286" width="30" height="14" rx="5" fill="#7fa5ba" stroke-width="2"/>
+
+    <!-- солнечная панель справа -->
+    <line x1="654" y1="318" x2="654" y2="386" stroke="#303c42" stroke-width="9"/>
+    <polygon points="576,274 714,254 736,316 598,336" fill="#355469"/>
+    <g stroke="#a8c9de" stroke-width="1.6">
+      <line x1="622" y1="267" x2="644" y2="329"/>
+      <line x1="668" y1="260" x2="690" y2="322"/>
+      <line x1="587" y1="305" x2="725" y2="285"/>
+    </g>
+
+    <!-- капсула снабжения (drop pod) в центре -->
+    <!-- опорные стойки -->
+    <path d="M332 342 L288 416 H312 L348 358 Z" fill="#4f6069"/>
+    <path d="M458 342 L502 416 H478 L442 358 Z" fill="#4f6069"/>
+    <line x1="395" y1="360" x2="395" y2="418" stroke="#324047" stroke-width="10"/>
+    <rect x="377" y="410" width="36" height="10" rx="3" fill="#4f6069"/>
+    <!-- корпус капсулы -->
+    <path d="M318 274 C318 190 354 146 395 146 C436 146 472 190 472 274 L462 356 H328 Z" fill="#fcf9f3"/>
+    <!-- носовая полоса и полоса маяка -->
+    <path d="M342 186 Q395 170 448 186" fill="none" stroke="#c78938" stroke-width="8"/>
+    <path d="M324 274 H466" stroke="#8e8575" stroke-width="2.5"/>
+    <rect x="356" y="218" width="78" height="40" rx="8" fill="#13201c"/>
+    <path d="M372 238 h12 l8 -12 l10 24 l8 -12 h12" fill="none" stroke="#72df97" stroke-width="3.5"/>
+    <!-- дверца грузового отсека -->
+    <rect x="348" y="290" width="94" height="66" rx="6" fill="#dfd7c8"/>
+    <circle cx="395" cy="140" r="10" fill="#e8b366"/>
+    <!-- мягкое свечение маяка -->
+    <circle cx="395" cy="140" r="24" fill="#e8b366" opacity="0.28" stroke="none"/>
+
+    <!-- открытый контейнер припасов и запечатанный пакет справа внизу -->
+    <rect x="466" y="378" width="96" height="58" rx="6" fill="#e8dfd0"/>
+    <rect x="466" y="378" width="96" height="12" rx="3" fill="#1f6b3b"/>
+    <circle cx="514" cy="412" r="11" fill="#fcf9f3" stroke="#1f6b3b" stroke-width="2.5"/>
+    <path d="M498 416 Q514 404 530 408" fill="none" stroke="#c78938" stroke-width="2.5"/>
+
+    <!-- конверт поддержки слева внизу -->
+    <rect x="210" y="376" width="92" height="60" rx="6" fill="#fcf9f3"/>
+    <path d="M210 380 L256 414 L302 380" fill="none" stroke="#1b2421" stroke-width="2.8"/>
+    <circle cx="256" cy="408" r="11" fill="#b84a35"/>
+    <circle cx="256" cy="408" r="4" fill="#fcf9f3" stroke="none"/>
+
+    <!-- пучки красной травы на переднем плане -->
+    <g fill="none" stroke="#7d2c1e" stroke-width="4">
+      <path d="M52 464 l-10 -32 M58 464 l4 -38 M66 464 l14 -26"/>
+      <path d="M126 474 l-8 -24 M134 474 l8 -28"/>
+      <path d="M684 468 l-12 -30 M692 468 l4 -36 M702 468 l14 -24"/>
+      <path d="M748 456 l-8 -24 M756 456 l10 -20"/>
+    </g>
+  </g>
+</svg>

@@ -53,6 +53,30 @@ The list of games slides out from the right edge of the page.
 
 ## Common questions
 
+### Will the voice-over be free?
+
+Yes. Finished voice packs will ship free for everyone. The studio fundraiser is open on Boosty with an open goal for RimWorld, and a subscription is support only, with no early access or closed builds.
+
+### Is this an official voice-over?
+
+No. It is an unofficial fan project made by one person together with an AI agent, not connected with the makers or publishers of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice will be synthesized from written descriptions. No real actor's voice is used or cloned.
+
+### How does this differ from the third-party RimTalk mod?
+
+The third-party community mod RimTalk generates colonist lines on the fly and reads them with a local synthetic voice. Events, quests and storyteller texts of the original game still have no voice-over in any language.
+
+### Why combine static voice with a local speech engine?
+
+Many texts are built during play from rules and variables, so pre-recorded files fit only fixed parts like storyteller intros and lore. The dynamic rest needs a local speech engine running inside the mod on the player's computer.
+
+### When will it be released and are game files included?
+
+I do not promise release dates. News appears here and in the RSS and JSON feeds when ready. RimWorld supports mods officially, and the pack will contain no files of the game.
+
 ### Does RimWorld have voice acting?
 
 No. The game has a storyteller, colonists and more than thirty languages, and nobody says a word out loud. Existing mods only generate colonist chatter on the fly. The game's own events and quests stay silent.
@@ -60,30 +84,6 @@ No. The game has a storyteller, colonists and more than thirty languages, and no
 ### Is there a Russian voice-over mod for RimWorld?
 
 Not yet. FamousMonsterr plans a voice for the storyteller's static texts first. The game assembles most of its texts during play, so the voice will come from a speech engine running on the player's computer, not from recorded files.
-
-### Is the voice-over free?
-
-Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
-
-### Are real actors' voices used?
-
-No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
-
-### Is this an official voice-over?
-
-No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
-
-### When will it be released?
-
-There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
-
-### How can I support it?
-
-With a small donation on Boosty; the fundraiser is already open. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
-
-### How do I follow the project?
-
-Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
 
 ## Pages
 

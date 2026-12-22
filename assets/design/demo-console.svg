@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Демо»: интерьер купола колонии, окно на красную траву и газовый гигант, консоль связи с осциллограммой и звуковыми дугами. -->
+  <g stroke="#1b2421" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- внутренняя обшивка купола -->
+    <rect width="800" height="500" fill="#e6dfd1" stroke="none"/>
+    <path d="M0 0 H800 V110 Q400 22 0 110 Z" fill="#d4cab8" stroke="none"/>
+    <path d="M0 110 Q400 22 800 110" fill="none" stroke="#8e8575" stroke-width="2.5"/>
+
+    <!-- широкое обзорное окно на фронтир -->
+    <rect x="64" y="56" width="672" height="228" rx="18" fill="#d7e2e4"/>
+    <clipPath id="rw-win-clip">
+      <rect x="64" y="56" width="672" height="228" rx="18"/>
+    </clipPath>
+    <g clip-path="url(#rw-win-clip)">
+      <!-- атмосферное небо -->
+      <rect x="64" y="56" width="672" height="228" fill="#cfe0e4" stroke="none"/>
+      <rect x="64" y="156" width="672" height="128" fill="#e8dcc8" stroke="none"/>
+      <!-- кольца за планетой (задняя дуга) -->
+      <ellipse cx="520" cy="144" rx="176" ry="30" transform="rotate(-14 520 144)" fill="none" stroke="#b99c74" stroke-width="9" opacity="0.65"/>
+      <!-- газовый гигант -->
+      <circle cx="520" cy="144" r="74" fill="#dfbe93" stroke="#8f7350" stroke-width="2"/>
+      <path d="M454 126 Q520 114 588 130 M449 150 Q520 138 591 154 M462 174 Q520 164 576 176" fill="none" stroke="#c99d6e" stroke-width="6" opacity="0.7"/>
+      <!-- кольца перед планетой -->
+      <path d="M350 186 A176 30 -14 0 0 690 102" fill="none" stroke="#efe2cc" stroke-width="7"/>
+      <path d="M356 188 A170 26 -14 0 0 684 106" fill="none" stroke="#a88a62" stroke-width="2.5"/>
+      <!-- дальние столовые горы -->
+      <polygon points="64,230 144,188 232,190 286,220 392,214 456,226 568,196 664,198 736,224 736,284 64,284" fill="#c77b62" stroke="#7d4736" stroke-width="2"/>
+      <!-- ближний холм с красной травой и силуэтом обломка -->
+      <path d="M64 246 Q240 218 420 242 T736 232 V284 H64 Z" fill="#b84a35" stroke="#6f2f22" stroke-width="2"/>
+      <polygon points="158,242 184,186 218,194 196,246" fill="#4f6069" stroke="#1b2421" stroke-width="2.5"/>
+      <!-- малый купол и солнечная панель вдалеке -->
+      <path d="M610 244 a34 28 0 0 1 68 0 Z" fill="#f3eee4" stroke="#1b2421" stroke-width="2"/>
+      <polygon points="274,238 336,228 346,246 284,256" fill="#355469" stroke="#1b2421" stroke-width="2"/>
+      <path d="M294 235 l10 18 M316 231 l10 18 M279 247 l62 -10" stroke="#9fc1d6" stroke-width="1.3"/>
+      <!-- мягкие перемычки рамы окна -->
+      <line x1="290" y1="56" x2="290" y2="284" stroke="#b6ab97" stroke-width="4"/>
+      <line x1="510" y1="56" x2="510" y2="284" stroke="#b6ab97" stroke-width="4"/>
+    </g>
+    <!-- повторная чёткая обводка иллюминатора -->
+    <rect x="64" y="56" width="672" height="228" rx="18" fill="none" stroke="#1b2421" stroke-width="4"/>
+    <!-- заклёпки рамы -->
+    <circle cx="84" cy="76" r="3.5" fill="#7d7568" stroke="none"/>
+    <circle cx="716" cy="76" r="3.5" fill="#7d7568" stroke="none"/>
+    <circle cx="84" cy="264" r="3.5" fill="#7d7568" stroke="none"/>
+    <circle cx="716" cy="264" r="3.5" fill="#7d7568" stroke="none"/>
+
+    <!-- пласталевый стол -->
+    <polygon points="0,336 800,336 800,500 0,500" fill="#cec4b1" stroke="none"/>
+    <rect x="0" y="328" width="800" height="22" fill="#dfd7c8"/>
+    <line x1="0" y1="350" x2="800" y2="350" stroke="#8e8575" stroke-width="2"/>
+
+    <!-- консоль связи с осциллограммой -->
+    <rect x="116" y="218" width="276" height="162" rx="14" fill="#32464f"/>
+    <rect x="134" y="236" width="240" height="104" rx="8" fill="#13201c"/>
+    <!-- сетка экрана -->
+    <g stroke="#29473d" stroke-width="1.2" opacity="0.8">
+      <line x1="134" y1="262" x2="374" y2="262"/>
+      <line x1="134" y1="288" x2="374" y2="288"/>
+      <line x1="134" y1="314" x2="374" y2="314"/>
+      <line x1="194" y1="236" x2="194" y2="340"/>
+      <line x1="254" y1="236" x2="254" y2="340"/>
+      <line x1="314" y1="236" x2="314" y2="340"/>
+    </g>
+    <!-- осциллограмма речи на экране -->
+    <path d="M148 288 H172 L182 272 L194 310 L208 256 L224 318 L240 264 L256 306 L272 248 L288 322 L304 270 L320 300 L334 278 L344 288 H360" fill="none" stroke="#72df97" stroke-width="4.5"/>
+    <!-- кнопки и индикаторы под экраном -->
+    <circle cx="152" cy="360" r="6" fill="#72df97" stroke-width="2"/>
+    <circle cx="174" cy="360" r="6" fill="#e8b366" stroke-width="2"/>
+    <circle cx="196" cy="360" r="6" fill="#c96a52" stroke-width="2"/>
+    <rect x="268" y="353" width="100" height="14" rx="4" fill="#1e2d34" stroke-width="2"/>
+    <!-- подставка консоли -->
+    <polygon points="104,380 404,380 420,414 88,414" fill="#465c66"/>
+
+    <!-- решётка динамика рядом -->
+    <rect x="424" y="264" width="104" height="132" rx="12" fill="#fcf9f3"/>
+    <circle cx="476" cy="322" r="34" fill="#23322c"/>
+    <circle cx="476" cy="322" r="18" fill="#355469"/>
+    <circle cx="476" cy="322" r="6" fill="#72df97" stroke="none"/>
+    <circle cx="476" cy="279" r="4" fill="#1f6b3b" stroke="none"/>
+    <rect x="454" y="370" width="44" height="10" rx="4" fill="#cfc4b2" stroke-width="2"/>
+
+    <!-- карточка события рассказчика с янтарным маячком -->
+    <rect x="556" y="274" width="160" height="140" rx="10" fill="#fcf9f3"/>
+    <rect x="556" y="274" width="10" height="140" rx="4" fill="#c78938" stroke="none"/>
+    <rect x="556" y="274" width="160" height="140" rx="10" fill="none" stroke="#1b2421" stroke-width="3.5"/>
+    <circle cx="586" cy="304" r="11" fill="#e8b366" stroke-width="2.5"/>
+    <path d="M610 298 H694 M610 314 H676 M580 342 H694 M580 362 H682 M580 382 H660" stroke="#55655f" stroke-width="4.5"/>
+
+    <!-- звуковые дуги от консоли и динамика -->
+    <g fill="none" stroke-width="5">
+      <path d="M518 228 a48 48 0 0 1 0 66" stroke="#1f6b3b"/>
+      <path d="M546 206 a78 78 0 0 1 0 110" stroke="#c78938"/>
+      <path d="M574 184 a108 108 0 0 1 0 154" stroke="#355469" opacity="0.72"/>
+    </g>
+
+    <!-- декоративный кабель на столе -->
+    <path d="M404 396 C416 420 456 422 476 396" fill="none" stroke="#1b2421" stroke-width="4"/>
+  </g>
+</svg>
