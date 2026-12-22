@@ -59,7 +59,7 @@ body.rw-page {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(245, 239, 229, 0.96);
+  background: var(--paper);
   border-bottom: 2px solid var(--ink);
   box-shadow: 0 2px 0 rgba(31, 107, 59, 0.12);
 }
@@ -457,7 +457,8 @@ body.rw-page .callout::after {
 .rw-stats-wrap {
   position: relative;
   z-index: 2;
-  margin-top: -18px;
+  margin-top: 0;
+  padding-top: var(--space-4);
   padding-bottom: var(--space-6);
 }
 
@@ -1144,7 +1145,7 @@ body.rw-page .kv dt {
     radial-gradient(circle at 24% 72%, rgba(237, 245, 239, 0.5) 1px, transparent 2px),
     radial-gradient(circle at 79% 78%, rgba(114, 223, 151, 0.45) 1.2px, transparent 2px);
   background-size: 320px 220px;
-  opacity: 0.7;
+  opacity: 0.35;
 }
 
 .rw-band-orbit .wrap {
@@ -1606,7 +1607,8 @@ body.rw-page .foot-support a {
   }
 
   .rw-stats-wrap {
-    margin-top: -12px;
+    margin-top: 0;
+    padding-top: var(--space-3);
   }
 
   .rw-fund-grid,
@@ -1750,7 +1752,7 @@ body.rw-page .foot-support a {
   .rw-page #main .wrap,
   .rw-page .foot .wrap {
     padding-left: 14px;
-    padding-right: 44px;
+    padding-right: 48px;
   }
 }
 
